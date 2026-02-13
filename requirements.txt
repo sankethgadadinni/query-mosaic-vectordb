@@ -1,0 +1,2 @@
+databricks-vectorsearch>=0.3.0
+azure-storage-blob>=12.20.0
