@@ -28,7 +28,7 @@ Open `.env` in your editor and replace the placeholder values (`WORKSPACE_URL`, 
 ### 1. Initialize the manager
 
 ```python
-from src.mosaic_vector_db import MosaicVectorDBManager
+from mosaic_vector_db import MosaicVectorDBManager
 
 manager = MosaicVectorDBManager(
     workspace_url="https://adb-<workspace>.azuredatabricks.net",
